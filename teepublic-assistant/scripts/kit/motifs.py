@@ -212,3 +212,16 @@ def candy_cane(s=1.0):
     d = f"M{60*s:.0f} {320*s:.0f} L{60*s:.0f} {-120*s:.0f} A{120*s:.0f} {120*s:.0f} 0 0 0 {-180*s:.0f} {-120*s:.0f}"
     return (f'<path d="{d}" stroke="#FFFFFF" stroke-width="{90*s:.0f}" fill="none" stroke-linecap="round"/>'
             f'<path d="{d}" stroke="#D7263D" stroke-width="{90*s:.0f}" fill="none" stroke-dasharray="{45*s:.0f} {45*s:.0f}"/>')
+
+def _party(s):
+    return (f'<polygon points="{-160*s:.0f},{-230*s:.0f} {40*s:.0f},{-720*s:.0f} {200*s:.0f},{-250*s:.0f}" fill="#4CC9F0"/>'
+            f'<path d="M{-110*s:.0f} {-330*s:.0f} L{150*s:.0f} {-380*s:.0f} M{-50*s:.0f} {-480*s:.0f} L{110*s:.0f} {-510*s:.0f}" stroke="#F2B134" stroke-width="{40*s:.0f}"/>'
+            f'<circle cx="{40*s:.0f}" cy="{-730*s:.0f}" r="{60*s:.0f}" fill="#FF8FA3"/>')
+HATS["party"] = _party
+
+def cloud(s=1.0, col="#DDE6F0"):
+    return (f'<circle cx="{-170*s:.0f}" cy="{20*s:.0f}" r="{150*s:.0f}" fill="{col}"/><circle cx="{30*s:.0f}" cy="{-70*s:.0f}" r="{210*s:.0f}" fill="{col}"/>'
+            f'<circle cx="{220*s:.0f}" cy="{30*s:.0f}" r="{140*s:.0f}" fill="{col}"/><rect x="{-320*s:.0f}" y="{20*s:.0f}" width="{680*s:.0f}" height="{150*s:.0f}" rx="{75*s:.0f}" fill="{col}"/>')
+
+def bolt(s=1.0, col="#FFD23F"):
+    return f'<polygon points="{20*s:.0f},{-160*s:.0f} {-110*s:.0f},{40*s:.0f} {0:.0f},{40*s:.0f} {-40*s:.0f},{200*s:.0f} {120*s:.0f},{-20*s:.0f} {10*s:.0f},{-20*s:.0f} {60*s:.0f},{-160*s:.0f}" fill="{col}"/>'
