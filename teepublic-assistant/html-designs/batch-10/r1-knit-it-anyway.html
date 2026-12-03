@@ -1,0 +1,55 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Shrik;src:url(../../fonts/shrikhand-latin-400-normal.woff)}
+@font-face{font-family:Pac;src:url(../../fonts/pacifico-latin-400-normal.woff)}
+@font-face{font-family:Grad;src:url(../../fonts/graduate-latin-400-normal.woff)}
+html,body{margin:0;width:900px;height:1100px;background:transparent;overflow:hidden}
+.wrap{position:absolute;inset:0;filter:url(#grain)}
+.arc{position:absolute;left:0;top:70px;width:900px;height:460px}
+.arc text{font-family:Shrik;font-size:158px;letter-spacing:4px;fill:#F6E7CF;paint-order:stroke;stroke:#2B1D16;stroke-width:14px}
+.shadow text{fill:none}
+.any{position:absolute;left:0;right:0;top:675px;text-align:center;font-family:Pac;font-size:175px;color:#F2B134;
+  transform:rotate(-6deg);
+  text-shadow:4px 4px 0 #2B1D16,8px 8px 0 #C8553D,12px 12px 0 #2B1D16,16px 16px 0 #3C8D8A,20px 20px 0 #2B1D16;
+  -webkit-text-stroke:6px #2B1D16;paint-order:stroke fill}
+.small{position:absolute;left:0;right:0;top:1030px;text-align:center;font-family:Grad;font-size:30px;letter-spacing:6px;color:#F6E7CF}
+.yarn{position:absolute;left:215px;top:270px;width:470px;height:494px}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="4" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 -2.6 2.35" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/>
+ </filter>
+ <radialGradient id="ball" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#F28A72"/><stop offset=".55" stop-color="#C8553D"/><stop offset="1" stop-color="#7E2A1D"/></radialGradient>
+ <clipPath id="bc"><circle cx="200" cy="230" r="170"/></clipPath>
+ <path id="top" d="M95 430 A380 380 0 0 1 805 430"/>
+</defs></svg>
+<div class="wrap">
+ <svg class="arc" viewBox="0 0 900 460">
+  <g transform="translate(14 14)"><text><textPath href="#top" startOffset="50%" text-anchor="middle" style="fill:#3C8D8A;stroke:#2B1D16;stroke-width:14px">KNIT IT</textPath></text></g>
+  <g transform="translate(7 7)"><text><textPath href="#top" startOffset="50%" text-anchor="middle" style="fill:#C8553D;stroke:#2B1D16;stroke-width:14px">KNIT IT</textPath></text></g>
+  <text><textPath href="#top" startOffset="50%" text-anchor="middle">KNIT IT</textPath></text>
+ </svg>
+ <svg class="yarn" viewBox="0 0 400 420">
+  <line x1="40" y1="40" x2="330" y2="380" stroke="#2B1D16" stroke-width="26" stroke-linecap="round"/>
+  <line x1="40" y1="40" x2="330" y2="380" stroke="#E7C58A" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="40" cy="40" r="22" fill="#F2B134" stroke="#2B1D16" stroke-width="6"/>
+  <circle cx="200" cy="230" r="176" fill="#2B1D16"/>
+  <circle cx="200" cy="230" r="170" fill="url(#ball)"/>
+  <g clip-path="url(#bc)" fill="none">
+   <g stroke="#7E2A1D" stroke-width="9" opacity=".6"><ellipse cx="200" cy="230" rx="175" ry="60" transform="rotate(-35 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="110" transform="rotate(-35 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="150" transform="rotate(-35 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="55" transform="rotate(40 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="100" transform="rotate(40 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="140" transform="rotate(40 200 230)"/><ellipse cx="200" cy="230" rx="170" ry="75" transform="rotate(95 200 230)"/><ellipse cx="200" cy="230" rx="170" ry="120" transform="rotate(95 200 230)"/></g>
+   <g stroke="#F6B19F" stroke-width="4" opacity=".5" transform="translate(-4 -4)"><ellipse cx="200" cy="230" rx="175" ry="60" transform="rotate(-35 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="110" transform="rotate(-35 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="150" transform="rotate(-35 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="55" transform="rotate(40 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="100" transform="rotate(40 200 230)"/><ellipse cx="200" cy="230" rx="175" ry="140" transform="rotate(40 200 230)"/><ellipse cx="200" cy="230" rx="170" ry="75" transform="rotate(95 200 230)"/><ellipse cx="200" cy="230" rx="170" ry="120" transform="rotate(95 200 230)"/></g>
+  </g>
+  <path d="M330 300 C 380 330 380 380 340 400 C 300 420 260 400 250 410" stroke="#C8553D" stroke-width="9" fill="none" stroke-linecap="round"/>
+  <line x1="360" y1="40" x2="90" y2="380" stroke="#2B1D16" stroke-width="26" stroke-linecap="round"/>
+  <line x1="360" y1="40" x2="90" y2="380" stroke="#E7C58A" stroke-width="16" stroke-linecap="round"/>
+  <circle cx="360" cy="40" r="22" fill="#F2B134" stroke="#2B1D16" stroke-width="6"/>
+  <g transform="translate(280 150) rotate(12)">
+   <path d="M0 18 C-28 -12 -12 -40 0 -22 C12 -40 28 -12 0 18 Z" fill="#F6E7CF" stroke="#2B1D16" stroke-width="5"/>
+   <path d="M0 -22 L-5 -6 L4 2 L-2 16" stroke="#2B1D16" stroke-width="5" fill="none"/>
+  </g>
+ </svg>
+ <div class="any">anyway</div>
+ <div class="small">THE BOYFRIEND SWEATER CURSE IS REAL</div>
+</div>
+</body></html>

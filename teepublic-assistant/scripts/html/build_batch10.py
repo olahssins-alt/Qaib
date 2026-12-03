@@ -21,7 +21,7 @@ html,body{{margin:0;width:900px;height:1100px;background:transparent;overflow:hi
 <svg width="0" height="0" style="position:absolute"><defs>
  <filter id="grain" x="0" y="0" width="100%" height="100%">
   <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="7" result="n"/>
-  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -0.9 1.2" result="m"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.35" result="m"/>
   <feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
  <filter id="soft3d" x="-10%" y="-10%" width="120%" height="120%">
   <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
@@ -69,16 +69,16 @@ page("r3-holiday-census-forecast", f"""
  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFE57A"/><stop offset="1" stop-color="#F29E1F"/></linearGradient></defs>
  <rect width="720" height="880" rx="56" fill="url(#card)"/>
  <rect x="16" y="16" width="688" height="848" rx="44" fill="none" stroke="#FFFFFF" stroke-opacity=".12" stroke-width="3"/>
- <g filter="url(#soft3d)" transform="translate(360 300) scale(.42)">{cl}</g>
+ <g filter="url(#soft3d)" transform="translate(360 395) scale(.30)">{cl}</g>
  {''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#fff" opacity=".7"/>' for x,y,r in [(120,180,6),(600,150,5),(560,340,7),(150,380,5),(640,250,4)])}
  <rect x="40" y="520" width="640" height="120" rx="26" fill="#E5384B"/>
  <rect x="40" y="680" width="640" height="2" fill="#fff" opacity=".2"/>
 </svg>
 <div class="abs" style="top:105px;font-family:Grad;font-size:30px;letter-spacing:8px;color:#C9D3EA">MY UNIT</div>
 <div class="abs" style="top:140px;font-family:Fraunces;font-size:170px;color:#fff;line-height:1">100%</div>
-<div class="abs" style="top:320px;font-family:Grad;font-size:26px;letter-spacing:4px;color:#C9D3EA">CENSUS · HOLIDAY SEASON</div>
+<div class="abs" style="top:318px;font-family:Grad;font-size:26px;letter-spacing:4px;color:#C9D3EA">CENSUS · HOLIDAY SEASON</div>
 <div class="abs" style="top:610px;font-family:Lilita;font-size:52px;letter-spacing:3px;color:#fff">⚠ BRACE YOURSELF</div>
-<div class="abs" style="top:670px;font-family:Grad;font-size:20px;letter-spacing:2px;color:#FFE1E4">HOLIDAY ADMISSIONS INCOMING. HYDRATE. PEE IF POSSIBLE.</div>
+<div class="abs" style="top:670px;font-family:Grad;font-size:16px;letter-spacing:1px;color:#FFE1E4">HOLIDAY ADMISSIONS INCOMING. HYDRATE. PEE IF POSSIBLE.</div>
 {''.join(f'<div style="position:absolute;left:150px;top:{775+i*42}px;width:600px;display:flex;justify-content:space-between;font-family:Grad;font-size:27px;color:#fff"><span>{d}</span><span style="color:#F2B134">{c}</span></div>' for i,(d,c) in enumerate([("THANKSGIVING","STORMY"),("DEC 24","STORMY"),("DEC 25","CHAOS"),("DEC 31","FIREWORKS")]))}
 <div class="abs" style="top:1015px;font-family:Grad;font-size:34px;letter-spacing:7px;color:#F4EAD8">HOLIDAY CENSUS FORECAST</div>
 """)
@@ -95,8 +95,8 @@ page("r4-cat-jumper-season", f"""
 <svg style="position:absolute;left:50px;top:170px;width:800px;height:800px" viewBox="0 0 800 800">
  <circle cx="400" cy="400" r="370" fill="#1F5E47"/><circle cx="400" cy="400" r="350" fill="none" stroke="#F4EAD8" stroke-width="5" stroke-dasharray="14 10"/>
  {''.join(f'<circle cx="{x}" cy="{y}" r="{r}" fill="#F4EAD8" opacity=".85"/>' for x,y,r in [(150,200,8),(650,190,10),(120,420,6),(690,430,7),(230,110,5),(580,640,6)])}
- <g filter="url(#soft3d)" transform="translate(0 130)">{sweater}</g>
- <g filter="url(#soft3d)" transform="translate(400 300) scale(.36)">{cat_head(0, 0, 1.0)}</g>
+ <g filter="url(#soft3d)" transform="translate(110 200) scale(.72)">{sweater}</g>
+ <g filter="url(#soft3d)" transform="translate(400 320) scale(.52)">{cat_head(0, 0, 1.0)}</g>
 </svg>
 {retro("CAT JUMPER", 118, "#F4EAD8", top=55)}
 {retro("SEASON", 140, "#F2B134", top=930)}
@@ -110,8 +110,8 @@ cake = ('<rect x="-300" y="0" width="600" height="260" rx="30" fill="#F7C6D0"/><
 flags = "".join(f'<polygon points="{40+i*82},20 {112+i*82},{20+8*((i%2))} {76+i*82},120" fill="{c}"/>' for i, c in enumerate(["#F28CB1", "#4CC9F0", "#F2B134", "#9ED8A5", "#B79CED"] * 2))
 page("r5-we-count-the-half-years", f"""
 <svg style="position:absolute;left:0;top:10px;width:900px;height:150px" viewBox="0 0 900 150"><path d="M20 20 Q450 60 880 20" stroke="#F4EAD8" stroke-width="4" fill="none"/><g filter="url(#soft3d)">{flags}</g></svg>
-<svg style="position:absolute;left:150px;top:110px;width:600px;height:640px" viewBox="-300 -380 600 640"><g filter="url(#soft3d)">{fr}</g></svg>
-<svg style="position:absolute;left:225px;top:600px;width:450px;height:260px" viewBox="-360 -210 720 500"><g filter="url(#soft3d)">{cake}</g>
+<svg style="position:absolute;left:150px;top:80px;width:600px;height:560px" viewBox="-300 -400 600 560"><g filter="url(#soft3d)" transform="scale(.62)">{fr}</g></svg>
+<svg style="position:absolute;left:225px;top:625px;width:450px;height:240px" viewBox="-360 -210 720 500"><g filter="url(#soft3d)">{cake}</g>
  <text x="0" y="190" text-anchor="middle" font-family="Bagel" font-size="130" fill="#C92A3B">14½</text></svg>
 <div class="abs" style="top:860px;font-family:FrauncesI;font-size:80px;color:#F4EAD8">we count the</div>
 {retro("HALF YEARS", 128, "#F2B134", top=950)}
