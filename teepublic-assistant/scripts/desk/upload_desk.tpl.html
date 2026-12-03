@@ -79,7 +79,7 @@ let dl = null; const dlReady = (async()=>{ try{ dl = await claude.use('downloads
 async function savePng(c, btn){
   await dlReady;
   if(!dl){ toast('Saving is not available here. Long-press the image to save it.'); return; }
-  try{ await dl.save({filename: c.slug + '.png', data: b64ToBlob(c.png)}); toast('Saved ' + c.slug + '.png'); }
+  try{ const data = c.src ? await (await fetch(c.src)).blob() : b64ToBlob(c.png); await dl.save({filename: c.slug + '.png', data}); toast('Saved ' + c.slug + '.png'); }
   catch(e){ if(e && e.code==='declined') return; toast('Could not save the file. Long-press the image instead.'); }
 }
 const store = { get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } }, set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} } };
@@ -103,7 +103,7 @@ CARDS.forEach((c, i) => {
       <div class="field"><div class="lab"><span>Supporting tags</span><span class="n"></span></div><div class="tags"></div><div><button class="btn ghost allTags" type="button">Copy all tags, comma separated</button></div></div>
       <p class="meta"></p>
     </div>`;
-  const img = $('img', el); img.src = 'data:image/png;base64,' + c.png; img.alt = c.head + ' design preview on a dark background';
+  const img = $('img', el); img.src = c.src || ('data:image/png;base64,' + c.png); img.alt = c.head + ' design preview on a dark background';
   $('h2', el).textContent = c.head;
   $('.file', el).textContent = c.slug + '.png, transparent';
   $('.stage .btn', el).addEventListener('click', e => savePng(c, e.currentTarget));

@@ -15,3 +15,8 @@ with sync_playwright() as p:
     pg.screenshot(path=str(out), omit_background=True)
     b.close()
 print(out)
+
+# Shrink the file: 256-colour palette with alpha (the grain hides any banding). 20 MB -> ~1.5 MB.
+from PIL import Image
+im = Image.open(out)
+im.quantize(colors=256, method=Image.Quantize.FASTOCTREE, dither=Image.Dither.NONE).save(out, optimize=True)

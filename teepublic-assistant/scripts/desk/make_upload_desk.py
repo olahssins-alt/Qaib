@@ -11,12 +11,13 @@ import base64, json, sys
 from pathlib import Path
 
 batch = json.load(open(sys.argv[1]))
+EXTERNAL = "--external" in sys.argv  # reference PNGs as files published next to the page instead of embedding them
 base = Path(sys.argv[1]).parent
 cards, plain = [], []
 for d in batch["designs"]:
-    png = base64.b64encode((base / d["png"]).read_bytes()).decode()
+    extra = {"src": f"{d['id']}.png"} if EXTERNAL else {"png": base64.b64encode((base / d["png"]).read_bytes()).decode()}
     cards.append(dict(slug=d["id"], head=d.get("heading", d["title"]), title=d["title"], main=d["main_tag"], tags=d["tags"],
-                      desc=d["description"], prod=d["products"], colors=d["colors"], png=png))
+                      desc=d["description"], prod=d["products"], colors=d["colors"], **extra))
     plain.append({k: d[k] for k in ("id", "title", "main_tag", "tags", "description", "products", "colors")})
 tpl = (Path(__file__).parent / "upload_desk.tpl.html").read_text()
 html = (tpl.replace("__BATCH_JSON__", json.dumps({"date": batch["date"], "designs": plain}).replace("</", "<\\/"))
