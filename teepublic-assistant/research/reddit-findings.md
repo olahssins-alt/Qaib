@@ -55,23 +55,53 @@ Source: top posts of the past year in 14 subreddits (40 each), searches for shir
 - The top posts in r/nursing, r/Teachers and r/books this year are about a nurse killed by ICE agents (Alex Pretti) and politics. Never turn a real person's death or a political fight into merch.
 - Never copy a commenter's exact joke; take the theme and write our own line.
 
-## New idea list from this research
-| # | Niche | Idea (our wording) | Based on |
-|---|---|---|---|
-| 1 | Pickleball | "All Lines Are In. Yes, Even That One." | center line thread |
-| 2 | Pickleball | "If You Have to Ask, It Was In" | comment line |
-| 3 | Pickleball | "Lob Me One More Time" (anti-lobber) | lobber post 1.2k |
-| 4 | Pickleball | "My DUPR Is a Personality Trait" | DUPR posts |
-| 5 | Nurses | Unit shirts: "ICU / ER / Night Shift" with an accurate rhythm strip and a dry line | ICU "send it" comment |
-| 6 | Nurses | "Thanks for the Pizza" (Nurses Week, neutral colors) | anything-but-a-raise posts |
-| 7 | Nurses | Dark neutral designs for male nurses: no pink, no cursive | male nurse comments |
-| 8 | Nurses | "Normal Sinus Rhythm Only" EKG joke, drawn correctly | EKG comment |
-| 9 | Teachers | "This Is My Spirit Day Shirt. All 12 of Them." | 12 dress-up days thread |
-| 10 | Teachers | "Please Submit Complaints to the Class HR Department" | fake HR post 11k |
-| 11 | Teachers | Joke multiple-choice test: winter break edition | joke answers thread |
-| 12 | Frenchies | "Sweater Weather (He Did Not Agree)" | sweater-hate posts |
-| 13 | Frenchies | "We Count the Half Years" for senior dogs | 15.5-year Frenchie post |
-| 14 | Mahjong | Real tile faces (dragon, dots, bams) as clean art, little text | r/Mahjong top posts |
-| 15 | Cats | "Chosen by the Cat Distribution System" (check the phrase first) | 98k post |
+## What people are talking about right now (top posts, 3 Nov – 2 Dec 2026)
+Only posts from the past month, so the ideas are current. Upvotes / comments in brackets.
 
-Next step: run each phrase through the keyword tracker (TeePublic result count + Google Trends) before designing.
+| Niche | Hot right now | Link |
+|---|---|---|
+| Nurses | "The sterile chancla, arbiter of the OR" (3.5k) | https://www.reddit.com/r/nursing/comments/1xmzkuv/ |
+| Nurses | Intensivist's guide because he was sick of hearing about "soft blood pressures" (2.8k) | https://www.reddit.com/r/nursing/comments/1xwm4oy/ |
+| Nurses | "Thanksgiving is coming up. Brace yourself" (2.2k) | https://www.reddit.com/r/nursing/comments/1xqyo30/ |
+| Nurses | Keeping count of how often a polite patient hits the call light (2.1k) | https://www.reddit.com/r/nursing/comments/1xx20fe/ |
+| Teachers | "Miss, were you alive in 2016?" (4k) | https://www.reddit.com/r/Teachers/comments/1xo36tl/ |
+| Teachers | "Stop. Working. Extra. Hours." (3.3k) | https://www.reddit.com/r/Teachers/comments/1xz3jd3/ |
+| Teachers | "It's November and we've already run out of copy paper" (3.3k) | https://www.reddit.com/r/Teachers/comments/1y4bn4o/ |
+| Teachers | "Mister Teacher, what time is it?" (2.8k, 634 comments: kids can't read clocks) | https://www.reddit.com/r/Teachers/comments/1y1c66y/ |
+| Pickleball | "Not a fever, just pickleball withdrawal" | https://www.reddit.com/r/Pickleball/comments/1xxmntp/ |
+| Pickleball | "Blood donation to the court gods" | https://www.reddit.com/r/Pickleball/comments/1y5abs3/ |
+| Pickleball | Dating a 4.0: "pickleball is a lifestyle, not a hobby" (287, 284 comments) | https://www.reddit.com/r/Pickleball/comments/1y1euv5/ |
+| Pickleball | "Toxic pickleball traits", drama and cliques at 4.0+, DUPR complaints | https://www.reddit.com/r/Pickleball/comments/1xypuob/ |
+| Frenchies | "We count the half years at this point" (3.3k, 25 Nov) | https://www.reddit.com/r/Frenchbulldogs/comments/1y5d6di/ |
+| Frenchies | Keeping seniors going past 10 (1.8k); "This is as far as I go!" (1.4k) | https://www.reddit.com/r/Frenchbulldogs/comments/1xyvv0b/ |
+| Cats | "R U ready for cat jumpers?" (46.8k): cats in Christmas sweaters | https://www.reddit.com/r/cats/comments/1y1ibd1/ |
+| Cats | "How do you say no biting to a little criminal" (64k); "Have you been stalked like this" (64.7k) | https://www.reddit.com/r/cats/comments/1xpl0px/ |
+| Knitting | "Made my boyfriend the halibut sweater, now I don't have a boyfriend" (17.9k) | https://www.reddit.com/r/knitting/comments/1xu11fk/ |
+| Knitting | "My first day knitting. I made a useless square!" (3.6k); "binding off 2,304 stitches" (3.7k) | https://www.reddit.com/r/knitting/comments/1xzu14j/ |
+| Mahjong | Chess.com adding mahjong; NYT "America loves mahjong" (427, 159 comments) | https://www.reddit.com/r/Mahjong/comments/1y2kcz9/ |
+| Books | Libraries busy again as budgets tighten; "breaking out their library cards" | https://www.reddit.com/r/books/comments/1xoheer/ |
+
+## Fresh idea list (from the past month only, our own wording)
+| # | Niche | Idea | Why now |
+|---|---|---|---|
+| 1 | Nurses | "Brace Yourself: Holiday Census Is Coming" (Thanksgiving to New Year) | "Brace yourself" post, Nov |
+| 2 | Nurses | "Call Light Count: 47" tally-mark shirt | call-light counting post, Nov |
+| 3 | Nurses | "Define Soft" (blood pressure joke, accurate numbers) | intensivist's guide, Nov |
+| 4 | Nurses (OR) | "Sterile Field Enforcer" with a flip-flop as the gavel | sterile chancla post, Nov |
+| 5 | Teachers | "Yes, I Was Alive in 2016" | 4k post, Nov |
+| 6 | Teachers | Analog clock: "It's This Time. Learn to Read It." | clock post, Nov |
+| 7 | Teachers | "Out of Copy Paper Since November" | copy paper post, Nov |
+| 8 | Teachers | "This Is My Spirit Day Shirt. All 12 of Them." | 12 dress-up days post, 1 Dec |
+| 9 | Pickleball | "Not Sick. Pickleball Withdrawal." | Nov post |
+| 10 | Pickleball | "Pickleball Is a Lifestyle, Not a Hobby" (check competition) | dating thread, Nov |
+| 11 | Pickleball | "All Lines Are In" (rules joke, still asked for) | center line thread |
+| 12 | Frenchies | "We Count the Half Years" senior Frenchie | 3.3k post, 25 Nov |
+| 13 | Frenchies | "This Is As Far As I Go" (flopped Frenchie) | Nov post |
+| 14 | Cats | "Cat Jumper Season" cat in an ugly sweater | 46.8k post, Nov |
+| 15 | Cats | "Little Criminal" kitten mugshot | 64k post, Nov |
+| 16 | Knitters | "Knitting a Boyfriend Sweater Is a Risk I'm Willing to Take" | 17.9k post, Nov |
+| 17 | Knitters | "Day One: Made a Useless Square. Proud." | 3.6k post, Nov |
+| 18 | Mahjong | "Discarding Unnecessary Brain Tiles" | Nov meme |
+| 19 | Books | "Library Card Holder Since Forever" / "My Library Card Is My Love Language" (check competition) | library-card revival, Nov |
+
+Before designing: run each phrase through the keyword tracker (TeePublic result count + Google Trends). Rerun this research every Sunday with time filter "week".
