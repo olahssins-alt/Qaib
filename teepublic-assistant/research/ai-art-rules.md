@@ -12,3 +12,13 @@ The user allows AI images only when the design shows care and real love for the 
    - Crop to one clear subject.
 6. **Reject on sight:** wrong hands or paws, extra limbs, melted faces, fake text, generic "cute" with no niche detail.
 7. **Mix.** In a batch of 5, about 2–3 use AI illustrations; the rest are pure typography or hand-drawn SVG.
+
+## Workflow: AI base, then edit and add (first applied to x1, batch 11)
+1. Generate one flat vintage illustration (recraft-v4.1, about 2.4¢) and download the master.
+2. Run `cutout.py`, then remove small fragments (connected components under 8000 px).
+3. In HTML/SVG, add our own layers:
+   - A cream sticker outline (feMorphology), so the art shows on dark shirts.
+   - Cream redrawn details (whiskers, for example).
+   - Hand-drawn props: Santa hat, medal, ribbon.
+   - The typography and a niche element (a dot-matrix scoreboard, for example).
+4. Run the page grain over everything, so AI and hand-drawn layers share one texture.
