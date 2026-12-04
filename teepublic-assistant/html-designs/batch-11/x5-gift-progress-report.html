@@ -1,0 +1,41 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Ultra;src:url(../../fonts/ultra-latin-400-normal.woff)}@font-face{font-family:Rubik;src:url(../../fonts/rubik-mono-one-latin-400-normal.woff)}@font-face{font-family:Bowlby;src:url(../../fonts/bowlby-one-sc-latin-400-normal.woff)}@font-face{font-family:Chewy;src:url(../../fonts/chewy-latin-400-normal.woff)}@font-face{font-family:DMI;src:url(../../fonts/dm-serif-display-latin-400-italic.woff)}@font-face{font-family:Shrik;src:url(../../fonts/shrikhand-latin-400-normal.woff)}@font-face{font-family:Bagel;src:url(../../fonts/bagel-fat-one-latin-400-normal.woff)}@font-face{font-family:Fraunces;src:url(../../fonts/fraunces-latin-900-normal.woff)}@font-face{font-family:FrauncesI;src:url(../../fonts/fraunces-latin-900-italic.woff)}@font-face{font-family:Marker;src:url(../../fonts/permanent-marker-latin-400-normal.woff)}@font-face{font-family:Grad;src:url(../../fonts/graduate-latin-400-normal.woff)}@font-face{font-family:Pac;src:url(../../fonts/pacifico-latin-400-normal.woff)}@font-face{font-family:Alfa;src:url(../../fonts/alfa-slab-one-latin-400-normal.woff)}@font-face{font-family:Lilita;src:url(../../fonts/lilita-one-latin-400-normal.woff)}
+html,body{margin:0;width:900px;height:1100px;background:transparent;overflow:hidden}
+.page{position:absolute;inset:0;filter:url(#grain)}
+.abs{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="7" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.35" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="soft3d" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+  <feSpecularLighting in="b" surfaceScale="4" specularConstant=".55" specularExponent="18" lighting-color="#ffffff" result="s">
+   <fePointLight x="-300" y="-400" z="500"/></feSpecularLighting>
+  <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b2"/><feOffset in="b2" dx="6" dy="10" result="o"/>
+  <feComposite in="SourceAlpha" in2="o" operator="arithmetic" k2="1" k3="-1" result="shade"/>
+  <feFlood flood-color="#000" flood-opacity=".28"/><feComposite in2="shade" operator="in" result="sh"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="s2"/></feMerge></filter>
+ <pattern id="knit" width="16" height="16" patternUnits="userSpaceOnUse">
+  <path d="M1 2 Q4 12 8 14 M15 2 Q12 12 8 14" stroke="#000" stroke-opacity=".22" stroke-width="2.2" fill="none"/></pattern>
+</defs></svg>
+<div class="page"><svg width="900" height="1100" viewBox="0 0 900 1100" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="knitred" width="20" height="22" patternUnits="userSpaceOnUse">
+<rect width="20" height="22" fill="#d8352a"/><path d="M2 1 Q5 15 10 21 M18 1 Q15 15 10 21" stroke="#8f1f18" stroke-width="3" fill="none"/></pattern>
+<clipPath id="ball"><circle cx="450" cy="170" r="108"/></clipPath></defs>
+<line x1="300" y1="300" x2="560" y2="40" stroke="#f2b33d" stroke-width="14" stroke-linecap="round"/><circle cx="566" cy="34" r="16" fill="#f6ead2"/>
+<line x1="600" y1="300" x2="340" y2="40" stroke="#f2b33d" stroke-width="14" stroke-linecap="round"/><circle cx="334" cy="34" r="16" fill="#f6ead2"/>
+<circle cx="450" cy="170" r="108" fill="#d8352a"/>
+<g clip-path="url(#ball)" fill="none" stroke="#8f1f18" stroke-width="7">
+ <path d="M330 120 Q450 60 570 130 M330 160 Q450 100 570 170 M330 200 Q450 140 570 210"/>
+ <path d="M380 60 Q470 170 400 290 M420 60 Q520 170 450 290 M470 60 Q560 180 510 290"/></g>
+<circle cx="450" cy="170" r="108" fill="none" stroke="#f6ead2" stroke-width="5"/>
+<path d="M548 220 Q640 300 700 250 Q760 200 800 290" fill="none" stroke="#d8352a" stroke-width="8" stroke-linecap="round"/>
+<text x="450" y="390" font-family="Alfa" font-size="56" fill="#f6ead2" text-anchor="middle" letter-spacing="1">GIFT PROGRESS REPORT</text>
+<text x="450" y="446" font-family="DMI" font-size="44" fill="#f2b33d" text-anchor="middle">a handmade Christmas, started too late</text>
+<text x="96" y="540" font-family="Lilita" font-size="48" fill="#f6ead2">SWEATER</text><rect x="370" y="500" width="400" height="56" rx="28" fill="#0e2a20" stroke="#f6ead2" stroke-width="6"/><clipPath id="c500"><rect x="373" y="503" width="394" height="50" rx="25"/></clipPath><rect x="370" y="500" width="352.0" height="56" fill="url(#knitred)" clip-path="url(#c500)"/><text x="780" y="540" font-family="Rubik" font-size="26" fill="#f2b33d" text-anchor="end" opacity="0">.</text><text x="706.0" y="539" font-family="Rubik" font-size="24" fill="#f6ead2" text-anchor="end">88%</text>
+<text x="96" y="630" font-family="Lilita" font-size="48" fill="#f6ead2">SLEEVES</text><rect x="370" y="590" width="400" height="56" rx="28" fill="#0e2a20" stroke="#f6ead2" stroke-width="6"/><clipPath id="c590"><rect x="373" y="593" width="394" height="50" rx="25"/></clipPath><rect x="370" y="590" width="200.0" height="56" fill="url(#knitred)" clip-path="url(#c590)"/><text x="780" y="630" font-family="Rubik" font-size="26" fill="#f2b33d" text-anchor="end" opacity="0">.</text><text x="584.0" y="629" font-family="Rubik" font-size="24" fill="#f2b33d" text-anchor="start">1 of 2</text>
+<text x="96" y="720" font-family="Lilita" font-size="48" fill="#f6ead2">PATIENCE</text><rect x="370" y="680" width="400" height="56" rx="28" fill="#0e2a20" stroke="#f6ead2" stroke-width="6"/><clipPath id="c680"><rect x="373" y="683" width="394" height="50" rx="25"/></clipPath><rect x="370" y="680" width="56.00000000000001" height="56" fill="url(#knitred)" clip-path="url(#c680)"/><text x="780" y="720" font-family="Rubik" font-size="26" fill="#f2b33d" text-anchor="end" opacity="0">.</text><text x="440.0" y="719" font-family="Rubik" font-size="24" fill="#f2b33d" text-anchor="start">14%</text>
+<text x="96" y="810" font-family="Lilita" font-size="48" fill="#f6ead2">SLEEP</text><rect x="370" y="770" width="400" height="56" rx="28" fill="#0e2a20" stroke="#f6ead2" stroke-width="6"/><clipPath id="c770"><rect x="373" y="773" width="394" height="50" rx="25"/></clipPath><rect x="370" y="770" width="12.0" height="56" fill="url(#knitred)" clip-path="url(#c770)"/><text x="780" y="810" font-family="Rubik" font-size="26" fill="#f2b33d" text-anchor="end" opacity="0">.</text><text x="396.0" y="809" font-family="Rubik" font-size="24" fill="#f2b33d" text-anchor="start">LOW</text>
+<text x="450" y="960" font-family="Pac" font-size="86" fill="#f6ead2" text-anchor="middle" transform="rotate(-3 450 950)">please act surprised</text>
+</svg></div></body></html>
