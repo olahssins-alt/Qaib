@@ -9,7 +9,7 @@ ns = {}
 exec(src[src.index("FONTS = "):src.index("def page(")], ns)
 EXTRA = "".join(f"@font-face{{font-family:{n};src:url(../../fonts/{f}.woff)}}" for n, f in [
     ("Ultra", "ultra-latin-400-normal"), ("Rubik", "rubik-mono-one-latin-400-normal"), ("Bowlby", "bowlby-one-sc-latin-400-normal"),
-    ("Chewy", "chewy-latin-400-normal"), ("DMI", "dm-serif-display-latin-400-italic"), ("Shrik", "shrikhand-latin-400-normal")])
+    ("Chewy", "chewy-latin-400-normal"), ("DMI", "dm-serif-display-latin-400-italic"), ("Brush", "caveat-brush-latin-400-normal"), ("Shrik", "shrikhand-latin-400-normal")])
 BASE = ns["BASE"].replace("<style>", "<style>" + EXTRA, 1)
 CREAM, RED, GREEN, GOLD, PINE, ORANGE = "#f6ead2", "#d8352a", "#2e8b57", "#f2b33d", "#123b2c", "#ec8a2f"
 
