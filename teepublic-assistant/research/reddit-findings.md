@@ -105,3 +105,10 @@ Only posts from the past month, so the ideas are current. Upvotes / comments in 
 | 19 | Books | "Library Card Holder Since Forever" / "My Library Card Is My Love Language" (check competition) | library-card revival, Nov |
 
 Before designing: run each phrase through the keyword tracker (TeePublic result count + Google Trends). Rerun this research every Sunday with time filter "week".
+
+## 2026-12-05 (batch 12 signals)
+- r/oddlysatisfying "A Christmas Tree with Books" (50k) → y1 Deck the Shelves
+- r/gardening "nothing to do but start next year's planning spreadsheet", "leave seed heads standing" → y2 Dormant, not done
+- r/gardening "3b has fallen. The mint surviveth." → y3 The Mint Survives (own wording)
+- AskReddit "wake up in a small-town Christmas movie" → y4 movie bingo (no brand names)
+- AskReddit "Men, what do you actually want for Christmas?" (2.3k comments) → y5 Dad's wish list receipt

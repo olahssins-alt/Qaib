@@ -19,7 +19,7 @@ edge = [lab[0], lab[:, 0], lab[:, -1]] + ([] if open_bottom else [lab[-1]])
 ids = np.setdiff1d(np.unique(np.concatenate(edge)), [0])
 bgmask = np.isin(lab, ids)
 # enclosed background pockets (e.g. between a tail and a body): very close to the background colour and not tiny
-tight = np.abs(a - bg).sum(axis=2) < 14
+tight = (np.abs(a - bg).sum(axis=2) < 14) & ("--keep-pockets" not in sys.argv)
 lab2, n2 = ndimage.label(tight & ~bgmask)
 if n2:
     sizes = ndimage.sum(np.ones_like(lab2), lab2, range(1, n2 + 1))
