@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Elite;src:url(../../fonts/special-elite-latin-400-normal.woff)}@font-face{font-family:Ultra;src:url(../../fonts/ultra-latin-400-normal.woff)}@font-face{font-family:Rubik;src:url(../../fonts/rubik-mono-one-latin-400-normal.woff)}@font-face{font-family:Bowlby;src:url(../../fonts/bowlby-one-sc-latin-400-normal.woff)}@font-face{font-family:Chewy;src:url(../../fonts/chewy-latin-400-normal.woff)}@font-face{font-family:DMI;src:url(../../fonts/dm-serif-display-latin-400-italic.woff)}@font-face{font-family:Brush;src:url(../../fonts/caveat-brush-latin-400-normal.woff)}@font-face{font-family:Shrik;src:url(../../fonts/shrikhand-latin-400-normal.woff)}@font-face{font-family:Bagel;src:url(../../fonts/bagel-fat-one-latin-400-normal.woff)}@font-face{font-family:Fraunces;src:url(../../fonts/fraunces-latin-900-normal.woff)}@font-face{font-family:FrauncesI;src:url(../../fonts/fraunces-latin-900-italic.woff)}@font-face{font-family:Marker;src:url(../../fonts/permanent-marker-latin-400-normal.woff)}@font-face{font-family:Grad;src:url(../../fonts/graduate-latin-400-normal.woff)}@font-face{font-family:Pac;src:url(../../fonts/pacifico-latin-400-normal.woff)}@font-face{font-family:Alfa;src:url(../../fonts/alfa-slab-one-latin-400-normal.woff)}@font-face{font-family:Lilita;src:url(../../fonts/lilita-one-latin-400-normal.woff)}
+html,body{margin:0;width:900px;height:1100px;background:transparent;overflow:hidden}
+.page{position:absolute;inset:0;filter:url(#grain)}
+.abs{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="7" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.35" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="soft3d" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+  <feSpecularLighting in="b" surfaceScale="4" specularConstant=".55" specularExponent="18" lighting-color="#ffffff" result="s">
+   <fePointLight x="-300" y="-400" z="500"/></feSpecularLighting>
+  <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b2"/><feOffset in="b2" dx="6" dy="10" result="o"/>
+  <feComposite in="SourceAlpha" in2="o" operator="arithmetic" k2="1" k3="-1" result="shade"/>
+  <feFlood flood-color="#000" flood-opacity=".28"/><feComposite in2="shade" operator="in" result="sh"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="s2"/></feMerge></filter>
+ <pattern id="knit" width="16" height="16" patternUnits="userSpaceOnUse">
+  <path d="M1 2 Q4 12 8 14 M15 2 Q12 12 8 14" stroke="#000" stroke-opacity=".22" stroke-width="2.2" fill="none"/></pattern>
+</defs></svg>
+<div class="page"><svg width="900" height="1100" viewBox="0 0 900 1100" xmlns="http://www.w3.org/2000/svg"><defs><path id="arcG" d="M214 520 A236 236 0 0 1 686 520"/><path id="arcB" d="M154 520 A296 296 0 0 0 746 520"/></defs>
+<circle cx="450" cy="520" r="340" fill="#f6ead2"/>
+<circle cx="450" cy="520" r="318" fill="#d8352a"/>
+<circle cx="450" cy="520" r="306" fill="none" stroke="#f6ead2" stroke-width="5" stroke-dasharray="10 10"/>
+<circle cx="450" cy="520" r="212" fill="#1d3557" stroke="#f6ead2" stroke-width="10"/>
+<text font-family="Alfa" font-size="64" fill="#f6ead2" letter-spacing="5" text-anchor="middle"><textPath href="#arcG" startOffset="50%">GYM REGULAR</textPath></text>
+<text font-family="Rubik" font-size="28" fill="#f2b33d" letter-spacing="5" text-anchor="middle"><textPath href="#arcB" startOffset="50%">★ NO RESOLUTION NEEDED ★</textPath></text>
+<text x="450" y="452" font-family="Rubik" font-size="30" fill="#f6ead2" text-anchor="middle" letter-spacing="6">EST.</text>
+<text x="450" y="520" font-family="Bowlby" font-size="56" fill="#f2b33d" text-anchor="middle" letter-spacing="2">BEFORE</text>
+<text x="450" y="582" font-family="Bowlby" font-size="56" fill="#f2b33d" text-anchor="middle" letter-spacing="2">JANUARY</text>
+<rect x="300" y="655" width="300" height="14" rx="7" fill="#f6ead2" stroke="#123b2c" stroke-width="4"/><rect x="335" y="619.0" width="22" height="86" rx="6" fill="#d8352a" stroke="#123b2c" stroke-width="4"/><rect x="309" y="630.0" width="22" height="64" rx="6" fill="#f2b33d" stroke="#123b2c" stroke-width="4"/><rect x="543" y="619.0" width="22" height="86" rx="6" fill="#d8352a" stroke="#123b2c" stroke-width="4"/><rect x="569" y="630.0" width="22" height="64" rx="6" fill="#f2b33d" stroke="#123b2c" stroke-width="4"/>
+<path d="M110 900 L790 900 L760 950 L790 1000 L110 1000 L140 950 Z" fill="#f2b33d" stroke="#123b2c" stroke-width="6" stroke-linejoin="round"/>
+<text x="450" y="968" font-family="Alfa" font-size="40" fill="#123b2c" text-anchor="middle" letter-spacing="1">STILL HERE IN FEBRUARY</text></svg></div></body></html>

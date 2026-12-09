@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Elite;src:url(../../fonts/special-elite-latin-400-normal.woff)}@font-face{font-family:Ultra;src:url(../../fonts/ultra-latin-400-normal.woff)}@font-face{font-family:Rubik;src:url(../../fonts/rubik-mono-one-latin-400-normal.woff)}@font-face{font-family:Bowlby;src:url(../../fonts/bowlby-one-sc-latin-400-normal.woff)}@font-face{font-family:Chewy;src:url(../../fonts/chewy-latin-400-normal.woff)}@font-face{font-family:DMI;src:url(../../fonts/dm-serif-display-latin-400-italic.woff)}@font-face{font-family:Brush;src:url(../../fonts/caveat-brush-latin-400-normal.woff)}@font-face{font-family:Shrik;src:url(../../fonts/shrikhand-latin-400-normal.woff)}@font-face{font-family:Bagel;src:url(../../fonts/bagel-fat-one-latin-400-normal.woff)}@font-face{font-family:Fraunces;src:url(../../fonts/fraunces-latin-900-normal.woff)}@font-face{font-family:FrauncesI;src:url(../../fonts/fraunces-latin-900-italic.woff)}@font-face{font-family:Marker;src:url(../../fonts/permanent-marker-latin-400-normal.woff)}@font-face{font-family:Grad;src:url(../../fonts/graduate-latin-400-normal.woff)}@font-face{font-family:Pac;src:url(../../fonts/pacifico-latin-400-normal.woff)}@font-face{font-family:Alfa;src:url(../../fonts/alfa-slab-one-latin-400-normal.woff)}@font-face{font-family:Lilita;src:url(../../fonts/lilita-one-latin-400-normal.woff)}
+html,body{margin:0;width:900px;height:1100px;background:transparent;overflow:hidden}
+.page{position:absolute;inset:0;filter:url(#grain)}
+.abs{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="7" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.35" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="soft3d" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+  <feSpecularLighting in="b" surfaceScale="4" specularConstant=".55" specularExponent="18" lighting-color="#ffffff" result="s">
+   <fePointLight x="-300" y="-400" z="500"/></feSpecularLighting>
+  <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b2"/><feOffset in="b2" dx="6" dy="10" result="o"/>
+  <feComposite in="SourceAlpha" in2="o" operator="arithmetic" k2="1" k3="-1" result="shade"/>
+  <feFlood flood-color="#000" flood-opacity=".28"/><feComposite in2="shade" operator="in" result="sh"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="s2"/></feMerge></filter>
+ <pattern id="knit" width="16" height="16" patternUnits="userSpaceOnUse">
+  <path d="M1 2 Q4 12 8 14 M15 2 Q12 12 8 14" stroke="#000" stroke-opacity=".22" stroke-width="2.2" fill="none"/></pattern>
+</defs></svg>
+<div class="page"><svg width="900" height="1100" viewBox="0 0 900 1100" xmlns="http://www.w3.org/2000/svg"><defs><filter id="halo" x="-5%" y="-5%" width="110%" height="110%"><feMorphology in="SourceAlpha" operator="dilate" radius="6" result="d"/>
+<feFlood flood-color="#f6ead2"/><feComposite in2="d" operator="in" result="o"/><feMerge><feMergeNode in="o"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<text x="450" y="92" font-family="Rubik" font-size="32" fill="#f2b33d" text-anchor="middle" letter-spacing="10">YEAR OF THE</text>
+<g font-family="Fraunces" font-size="134" text-anchor="middle"><text x="458" y="222" fill="#d8352a">FIRE GOAT</text><text x="450" y="214" fill="#f6ead2">FIRE GOAT</text></g>
+<image href="../art/goat-13.png" x="40" y="250" width="820" height="606" filter="url(#halo)"/>
+<path d="M110 760 q-27.0 -27.0 0 -54 q5.4 18.9 17.28 22.68 q6.4799999999999995 -17.28 1.08 -33.48 q32.4 24.3 6.4799999999999995 64.8 Z" fill="#f2b33d" stroke="#123b2c" stroke-width="4" stroke-linejoin="round"/><path d="M160 790 q-19.0 -19.0 0 -38 q3.8000000000000003 13.299999999999999 12.16 15.959999999999999 q4.56 -12.16 0.76 -23.56 q22.8 17.1 4.56 45.6 Z" fill="#d8352a" stroke="#123b2c" stroke-width="4" stroke-linejoin="round"/><path d="M770 790 q-23.0 -23.0 0 -46 q4.6000000000000005 16.099999999999998 14.72 19.32 q5.52 -14.72 0.92 -28.52 q27.599999999999998 20.7 5.52 55.199999999999996 Z" fill="#f2b33d" stroke="#123b2c" stroke-width="4" stroke-linejoin="round"/><path d="M820 760 q-17.0 -17.0 0 -34 q3.4000000000000004 11.899999999999999 10.88 14.28 q4.08 -10.88 0.68 -21.08 q20.4 15.3 4.08 40.8 Z" fill="#d8352a" stroke="#123b2c" stroke-width="4" stroke-linejoin="round"/>
+<g transform="rotate(-4 450 960)"><rect x="350" y="872" width="200" height="176" rx="18" fill="#d8352a" stroke="#f6ead2" stroke-width="8"/>
+<rect x="366" y="888" width="168" height="144" rx="10" fill="none" stroke="#f6ead2" stroke-width="3"/>
+<text x="450" y="984" font-family="Alfa" font-size="56" fill="#f6ead2" text-anchor="middle">2027</text></g>
+<text x="210" y="980" font-family="Rubik" font-size="22" fill="#f2b33d" text-anchor="middle" letter-spacing="4">LUNAR</text>
+<text x="210" y="1012" font-family="Rubik" font-size="22" fill="#f2b33d" text-anchor="middle" letter-spacing="4">NEW YEAR</text>
+<text x="690" y="980" font-family="Rubik" font-size="22" fill="#f2b33d" text-anchor="middle" letter-spacing="4">FEB 6</text>
+<text x="690" y="1012" font-family="Rubik" font-size="22" fill="#f2b33d" text-anchor="middle" letter-spacing="4">2027</text></svg></div></body></html>

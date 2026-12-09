@@ -1,0 +1,121 @@
+<title>TeePublic Upload Desk</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column of five upload cards; each card mirrors the order of TeePublic's upload form (file, title, main tag, tags, description, products). */
+:root{--bg:#EEF1F0;--card:#FFFFFF;--ink:#161B1E;--mute:#5B6670;--line:#D5DBDA;--accent:#1B6B5A;--accent-ink:#FFFFFF;--hi:#E6A92B;--stage:#14171A;--ok:#1B6B5A;--field:#F5F7F6;
+--display:"Barlow Condensed","Arial Narrow",Impact,sans-serif;--body:"Barlow",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0F1214;--card:#181D20;--ink:#E8EDEC;--mute:#98A4AB;--line:#2C3438;--accent:#4FB79F;--accent-ink:#0B1412;--hi:#E6A92B;--stage:#0A0C0E;--ok:#4FB79F;--field:#101417;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0F1214;--card:#181D20;--ink:#E8EDEC;--mute:#98A4AB;--line:#2C3438;--accent:#4FB79F;--accent-ink:#0B1412;--hi:#E6A92B;--stage:#0A0C0E;--ok:#4FB79F;--field:#101417;color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;padding-inline:16px;padding-block:28px 56px}
+.wrap{max-width:980px;margin:0 auto}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.2rem,6vw,3.4rem);line-height:1;margin:0 0 10px;text-wrap:balance;letter-spacing:.01em}
+.lede{color:var(--mute);max-width:62ch;margin:0 0 22px}
+.rules{display:flex;flex-wrap:wrap;gap:8px 18px;padding:12px 14px;border:1px solid var(--line);background:var(--card);margin:0 0 26px;font-size:.92rem}
+.rules b{font-family:var(--display);font-size:1.05rem;letter-spacing:.04em;text-transform:uppercase}
+.rules a{color:var(--accent)}
+.card{background:var(--card);border:1px solid var(--line);margin:0 0 22px;display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr)}
+.card.done{opacity:.62}
+.stage{background:var(--stage);padding:18px;display:flex;flex-direction:column;gap:14px;align-items:stretch}
+.stage img{width:100%;height:auto;display:block;aspect-ratio:4500/5500}
+.stage .file{font-family:var(--mono);font-size:.78rem;color:#98A4AB;word-break:break-all}
+.btn{font:600 .95rem var(--body);border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);padding:10px 14px;cursor:pointer;min-height:44px}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:focus-visible,.chip:focus-visible,summary:focus-visible{outline:3px solid var(--hi);outline-offset:2px}
+.body{padding:18px 18px 20px;min-width:0;display:flex;flex-direction:column;gap:14px}
+.head{display:flex;gap:12px;justify-content:space-between;align-items:flex-start;flex-wrap:wrap}
+.head h2{font-family:var(--display);font-weight:700;font-size:1.7rem;line-height:1.05;margin:0;min-width:0}
+.head label{display:flex;gap:8px;align-items:center;font-size:.9rem;color:var(--mute);cursor:pointer;white-space:nowrap}
+.head input{width:20px;height:20px;accent-color:var(--accent)}
+.field{display:grid;gap:6px}
+.lab{display:flex;justify-content:space-between;align-items:baseline;gap:10px;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.lab .n{font-family:var(--mono);letter-spacing:0;text-transform:none;font-weight:400}
+.val{background:var(--field);border:1px solid var(--line);padding:9px 11px;font-family:var(--mono);font-size:.9rem;overflow-wrap:anywhere;user-select:all}
+.row{display:flex;gap:8px;align-items:stretch}
+.row .val{flex:1;min-width:0}
+.row .btn{flex:none;padding-inline:12px}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.chip{font:500 .82rem var(--mono);background:var(--field);border:1px solid var(--line);color:var(--ink);padding:4px 8px;cursor:pointer}
+.chip.copied,.btn.copied{background:var(--hi);color:#161B1E;border-color:var(--hi)}
+.meta{font-size:.9rem;color:var(--mute);margin:0}
+.meta b{color:var(--ink);font-weight:600}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(18px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);padding:10px 16px;font-size:.92rem;max-width:calc(100% - 32px);z-index:5}
+@media (max-width:720px){.card{grid-template-columns:1fr}.stage{flex-direction:row;flex-wrap:wrap;align-items:flex-start}.stage img{width:min(100%,260px);margin-inline:auto}.stage>div{flex:1 1 100%}}
+@media (prefers-reduced-motion:no-preference){.card{transition:opacity .2s}}
+</style>
+
+<div class="wrap">
+  <h1>TeePublic Upload Desk</h1>
+  <p class="lede" id="batchline"></p>
+  <div class="rules">
+    <span><b>Before you publish</b></span>
+    <span>Search each title on <a href="https://www.teepublic.com" target="_blank" rel="noopener">teepublic.com</a>. If an almost identical design exists, change the wording.</span>
+    <span>Pick dark shirt colors only. Add your own touch to each file.</span>
+  </div>
+  <div id="cards"></div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<script type="application/json" id="batch-data">{"date": "2026-12-09", "designs": [{"id": "z1-100-days-tally", "title": "100 Days of School Teacher Tally Marks Funny", "main_tag": "100 days of school", "tags": ["100th day of school", "100 days of school teacher", "teacher shirt", "funny teacher", "tally marks", "chalkboard", "kindergarten teacher", "elementary teacher", "teacher gift", "100 days smarter", "school celebration", "teacher life", "first grade teacher", "teacher appreciation"], "description": "100 days of school in chalk tally marks, the last five in red. I counted every single one. Signed: your teacher, still standing.", "products": "T-shirt (forest green). Also enable: crewneck sweatshirt, hoodie, mug, sticker.", "colors": "forest green, black, navy, charcoal"}, {"id": "z2-fire-goat-2027", "title": "Year of the Fire Goat 2027 Lunar New Year", "main_tag": "lunar new year", "tags": ["year of the goat", "fire goat 2027", "lunar new year 2027", "chinese new year", "goat zodiac", "chinese zodiac", "woodblock print", "plum blossom", "new year 2027", "zodiac goat", "spring festival", "vintage asian art", "goat lover", "red sun"], "description": "Year of the Fire Goat, 2027. A woodblock-style mountain goat leaping over teal waves past a red sun and plum blossoms, with a red 2027 seal. Lunar New Year, February 6, 2027.", "products": "T-shirt (black). Also enable: crewneck sweatshirt, hoodie, tote bag, mug, sticker.", "colors": "black, navy, charcoal, white"}, {"id": "z3-out-of-office-hibernating", "title": "Out of Office Back in Spring Hibernating Bear", "main_tag": "hibernation", "tags": ["hibernation", "hibernating bear", "out of office", "winter bear", "cozy winter", "introvert", "do not disturb", "sleepy bear", "winter sweatshirt", "hibernation season", "nap lover", "cozy season", "homebody", "snow day"], "description": "Auto-reply: out of office. A bear asleep in a snowy cave under a plaid blanket, knit beanie on, cocoa and books nearby, with a Do Not Disturb sign. Back in spring. Replies may be delayed until March.", "products": "Crewneck sweatshirt (navy). Also enable: t-shirt, hoodie, mug, sticker, tote bag.", "colors": "navy, black, forest green, charcoal"}, {"id": "z4-gym-regular-before-january", "title": "Gym Regular Est Before January Funny Gym Patch", "main_tag": "gym", "tags": ["gym regular", "funny gym", "new year gym", "january gym", "gym humor", "workout shirt", "weightlifting", "fitness", "resolution", "gym rat", "barbell", "lifting", "gym lover gift", "varsity patch"], "description": "Gym Regular, est. before January, still here in February. A varsity chenille-style patch with a barbell for the lifters who never needed a resolution.", "products": "T-shirt (black). Also enable: hoodie, tank top, crewneck sweatshirt, sticker, mug.", "colors": "black, charcoal, navy, white"}, {"id": "z5-zero-proof-social-club", "title": "Zero Proof Social Club Mocktail Matchbook", "main_tag": "dry january", "tags": ["dry january", "zero proof", "mocktail", "sober curious", "mocktail club", "sobriety", "alcohol free", "no hangovers", "retro matchbook", "vintage bar", "new year resolution", "sober gift", "mocktail lover", "social club"], "description": "Zero Proof Social Club: a vintage matchbook with a pink mocktail and a citrus wheel. Mocktails, no hangovers. Members only, est. January. Undated, so it sells every year.", "products": "T-shirt (maroon). Also enable: crewneck sweatshirt, hoodie, mug, sticker, tote bag.", "colors": "maroon, black, navy, forest green"}]}</script>
+
+<script>
+const BATCH = {"date": "2026-12-09"};
+const CARDS = [{"slug": "z1-100-days-tally", "head": "100 Days of School Teacher Tally Marks Funny", "title": "100 Days of School Teacher Tally Marks Funny", "main": "100 days of school", "tags": ["100th day of school", "100 days of school teacher", "teacher shirt", "funny teacher", "tally marks", "chalkboard", "kindergarten teacher", "elementary teacher", "teacher gift", "100 days smarter", "school celebration", "teacher life", "first grade teacher", "teacher appreciation"], "desc": "100 days of school in chalk tally marks, the last five in red. I counted every single one. Signed: your teacher, still standing.", "prod": "T-shirt (forest green). Also enable: crewneck sweatshirt, hoodie, mug, sticker.", "colors": "forest green, black, navy, charcoal", "src": "z1-100-days-tally.png"}, {"slug": "z2-fire-goat-2027", "head": "Year of the Fire Goat 2027 Lunar New Year", "title": "Year of the Fire Goat 2027 Lunar New Year", "main": "lunar new year", "tags": ["year of the goat", "fire goat 2027", "lunar new year 2027", "chinese new year", "goat zodiac", "chinese zodiac", "woodblock print", "plum blossom", "new year 2027", "zodiac goat", "spring festival", "vintage asian art", "goat lover", "red sun"], "desc": "Year of the Fire Goat, 2027. A woodblock-style mountain goat leaping over teal waves past a red sun and plum blossoms, with a red 2027 seal. Lunar New Year, February 6, 2027.", "prod": "T-shirt (black). Also enable: crewneck sweatshirt, hoodie, tote bag, mug, sticker.", "colors": "black, navy, charcoal, white", "src": "z2-fire-goat-2027.png"}, {"slug": "z3-out-of-office-hibernating", "head": "Out of Office Back in Spring Hibernating Bear", "title": "Out of Office Back in Spring Hibernating Bear", "main": "hibernation", "tags": ["hibernation", "hibernating bear", "out of office", "winter bear", "cozy winter", "introvert", "do not disturb", "sleepy bear", "winter sweatshirt", "hibernation season", "nap lover", "cozy season", "homebody", "snow day"], "desc": "Auto-reply: out of office. A bear asleep in a snowy cave under a plaid blanket, knit beanie on, cocoa and books nearby, with a Do Not Disturb sign. Back in spring. Replies may be delayed until March.", "prod": "Crewneck sweatshirt (navy). Also enable: t-shirt, hoodie, mug, sticker, tote bag.", "colors": "navy, black, forest green, charcoal", "src": "z3-out-of-office-hibernating.png"}, {"slug": "z4-gym-regular-before-january", "head": "Gym Regular Est Before January Still Here in February", "title": "Gym Regular Est Before January Funny Gym Patch", "main": "gym", "tags": ["gym regular", "funny gym", "new year gym", "january gym", "gym humor", "workout shirt", "weightlifting", "fitness", "resolution", "gym rat", "barbell", "lifting", "gym lover gift", "varsity patch"], "desc": "Gym Regular, est. before January, still here in February. A varsity chenille-style patch with a barbell for the lifters who never needed a resolution.", "prod": "T-shirt (black). Also enable: hoodie, tank top, crewneck sweatshirt, sticker, mug.", "colors": "black, charcoal, navy, white", "src": "z4-gym-regular-before-january.png"}, {"slug": "z5-zero-proof-social-club", "head": "Zero Proof Social Club Mocktail Matchbook", "title": "Zero Proof Social Club Mocktail Matchbook", "main": "dry january", "tags": ["dry january", "zero proof", "mocktail", "sober curious", "mocktail club", "sobriety", "alcohol free", "no hangovers", "retro matchbook", "vintage bar", "new year resolution", "sober gift", "mocktail lover", "social club"], "desc": "Zero Proof Social Club: a vintage matchbook with a pink mocktail and a citrus wheel. Mocktails, no hangovers. Members only, est. January. Undated, so it sells every year.", "prod": "T-shirt (maroon). Also enable: crewneck sweatshirt, hoodie, mug, sticker, tote bag.", "colors": "maroon, black, navy, forest green", "src": "z5-zero-proof-social-club.png"}];
+const $ = (s, el=document) => el.querySelector(s);
+const toastEl = $('#toast'); let tt;
+function toast(msg){ toastEl.textContent = msg; toastEl.hidden = false; clearTimeout(tt); tt = setTimeout(()=>toastEl.hidden = true, 2200); }
+async function copy(text, btn){
+  try { await navigator.clipboard.writeText(text); }
+  catch(e){
+    const ta = document.createElement('textarea'); ta.value = text; ta.style.position='fixed'; ta.style.opacity='0';
+    document.body.appendChild(ta); ta.select(); let ok=false; try{ ok=document.execCommand('copy') }catch(_){} ta.remove();
+    if(!ok){ toast('Copy blocked. Select the text and copy it by hand.'); return; }
+  }
+  if(btn){ const t = btn.textContent; btn.classList.add('copied'); if(btn.tagName==='BUTTON') btn.textContent='Copied'; setTimeout(()=>{btn.classList.remove('copied'); if(btn.tagName==='BUTTON') btn.textContent=t;}, 1200); }
+  toast('Copied');
+}
+function b64ToBlob(b64){ const bin = atob(b64), u = new Uint8Array(bin.length); for(let i=0;i<bin.length;i++) u[i]=bin.charCodeAt(i); return new Blob([u],{type:'image/png'}); }
+let dl = null; const dlReady = (async()=>{ try{ dl = await claude.use('downloads'); }catch(e){ dl = null; } })();
+async function savePng(c, btn){
+  await dlReady;
+  if(!dl){ toast('Saving is not available here. Long-press the image to save it.'); return; }
+  try{ const data = c.src ? await (await fetch(c.src)).blob() : b64ToBlob(c.png); await dl.save({filename: c.slug + '.png', data}); toast('Saved ' + c.slug + '.png'); }
+  catch(e){ if(e && e.code==='declined') return; toast('Could not save the file. Long-press the image instead.'); }
+}
+const store = { get(k){ try{ return localStorage.getItem(k) }catch(e){ return null } }, set(k,v){ try{ localStorage.setItem(k,v) }catch(e){} } };
+function field(label, value, note){
+  const wrap = document.createElement('div'); wrap.className='field';
+  wrap.innerHTML = `<div class="lab"><span></span><span class="n"></span></div><div class="row"><div class="val"></div><button class="btn ghost" type="button">Copy</button></div>`;
+  $('.lab span', wrap).textContent = label; $('.n', wrap).textContent = note || '';
+  $('.val', wrap).textContent = value; const b = $('button', wrap); b.addEventListener('click', ()=>copy(value, b));
+  return wrap;
+}
+$('#batchline').textContent = 'Batch ' + BATCH.date + ': ' + CARDS.length + ' designs. Each card follows the order of TeePublic\'s upload form: save the file, then copy each field and paste it in.';
+const root = $('#cards');
+CARDS.forEach((c, i) => {
+  const el = document.createElement('section'); el.className = 'card';
+  const key = 'done:' + c.slug;
+  el.innerHTML = `
+    <div class="stage"><img alt="" width="450" height="550"><div><button class="btn" type="button" style="width:100%">Save PNG (4500 × 5500)</button><p class="file" style="margin:10px 0 0"></p></div></div>
+    <div class="body">
+      <div class="head"><h2></h2><label><input type="checkbox"> Uploaded</label></div>
+      <div class="fields"></div>
+      <div class="field"><div class="lab"><span>Supporting tags</span><span class="n"></span></div><div class="tags"></div><div><button class="btn ghost allTags" type="button">Copy all tags, comma separated</button></div></div>
+      <p class="meta"></p>
+    </div>`;
+  const img = $('img', el); img.src = c.src || ('data:image/png;base64,' + c.png); img.alt = c.head + ' design preview on a dark background';
+  $('h2', el).textContent = c.head;
+  $('.file', el).textContent = c.slug + '.png, transparent';
+  $('.stage .btn', el).addEventListener('click', e => savePng(c, e.currentTarget));
+  const f = $('.fields', el);
+  f.append(field('Title', c.title, c.title.length + ' chars'), field('Main tag', c.main), field('Description', c.desc));
+  $('.tags', el).append(...c.tags.map(t => { const b = document.createElement('button'); b.type='button'; b.className='chip'; b.textContent=t; b.addEventListener('click', ()=>copy(t,b)); return b; }));
+  $('.lab .n', $('.tags', el).parentElement).textContent = c.tags.length + ' tags';
+  const all = $('.allTags', el); all.addEventListener('click', ()=>copy(c.tags.join(', '), all));
+  const m = $('.meta', el); m.innerHTML = '<b>Products:</b> <span></span><br><b>Colors:</b> <span></span>';
+  m.querySelectorAll('span')[0].textContent = c.prod; m.querySelectorAll('span')[1].textContent = c.colors;
+  const cb = $('input', el); cb.id = 'done-' + i; cb.checked = store.get(key) === '1'; el.classList.toggle('done', cb.checked);
+  cb.addEventListener('change', ()=>{ store.set(key, cb.checked ? '1' : '0'); el.classList.toggle('done', cb.checked); });
+  root.append(el);
+});
+</script>
