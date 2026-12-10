@@ -1,0 +1,45 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:Elite;src:url(../../fonts/special-elite-latin-400-normal.woff)}@font-face{font-family:Ultra;src:url(../../fonts/ultra-latin-400-normal.woff)}@font-face{font-family:Rubik;src:url(../../fonts/rubik-mono-one-latin-400-normal.woff)}@font-face{font-family:Bowlby;src:url(../../fonts/bowlby-one-sc-latin-400-normal.woff)}@font-face{font-family:Chewy;src:url(../../fonts/chewy-latin-400-normal.woff)}@font-face{font-family:DMI;src:url(../../fonts/dm-serif-display-latin-400-italic.woff)}@font-face{font-family:Brush;src:url(../../fonts/caveat-brush-latin-400-normal.woff)}@font-face{font-family:Shrik;src:url(../../fonts/shrikhand-latin-400-normal.woff)}@font-face{font-family:Bagel;src:url(../../fonts/bagel-fat-one-latin-400-normal.woff)}@font-face{font-family:Fraunces;src:url(../../fonts/fraunces-latin-900-normal.woff)}@font-face{font-family:FrauncesI;src:url(../../fonts/fraunces-latin-900-italic.woff)}@font-face{font-family:Marker;src:url(../../fonts/permanent-marker-latin-400-normal.woff)}@font-face{font-family:Grad;src:url(../../fonts/graduate-latin-400-normal.woff)}@font-face{font-family:Pac;src:url(../../fonts/pacifico-latin-400-normal.woff)}@font-face{font-family:Alfa;src:url(../../fonts/alfa-slab-one-latin-400-normal.woff)}@font-face{font-family:Lilita;src:url(../../fonts/lilita-one-latin-400-normal.woff)}
+html,body{margin:0;width:900px;height:1100px;background:transparent;overflow:hidden}
+.page{position:absolute;inset:0;filter:url(#grain)}
+.abs{position:absolute;left:0;right:0;text-align:center}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+ <filter id="grain" x="0" y="0" width="100%" height="100%">
+  <feTurbulence type="fractalNoise" baseFrequency="1.4" numOctaves="2" seed="7" result="n"/>
+  <feColorMatrix in="n" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -2.6 2.35" result="m"/>
+  <feComposite in="SourceGraphic" in2="m" operator="in"/></filter>
+ <filter id="soft3d" x="-10%" y="-10%" width="120%" height="120%">
+  <feGaussianBlur in="SourceAlpha" stdDeviation="6" result="b"/>
+  <feSpecularLighting in="b" surfaceScale="4" specularConstant=".55" specularExponent="18" lighting-color="#ffffff" result="s">
+   <fePointLight x="-300" y="-400" z="500"/></feSpecularLighting>
+  <feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/>
+  <feGaussianBlur in="SourceAlpha" stdDeviation="10" result="b2"/><feOffset in="b2" dx="6" dy="10" result="o"/>
+  <feComposite in="SourceAlpha" in2="o" operator="arithmetic" k2="1" k3="-1" result="shade"/>
+  <feFlood flood-color="#000" flood-opacity=".28"/><feComposite in2="shade" operator="in" result="sh"/>
+  <feMerge><feMergeNode in="SourceGraphic"/><feMergeNode in="sh"/><feMergeNode in="s2"/></feMerge></filter>
+ <pattern id="knit" width="16" height="16" patternUnits="userSpaceOnUse">
+  <path d="M1 2 Q4 12 8 14 M15 2 Q12 12 8 14" stroke="#000" stroke-opacity=".22" stroke-width="2.2" fill="none"/></pattern>
+</defs></svg>
+<div class="page"><svg width="900" height="1100" viewBox="0 0 900 1100" xmlns="http://www.w3.org/2000/svg"><text x="450" y="98" font-family="Rubik" font-size="30" fill="#f2b33d" text-anchor="middle" letter-spacing="8">CLASS OF 2027</text>
+<text x="450" y="200" font-family="Bowlby" font-size="104" fill="#f6ead2" text-anchor="middle" letter-spacing="3">SENIORITIS</text>
+<g transform="rotate(-5 450 620)">
+ <rect x="260" y="250" width="380" height="96" rx="14" fill="#f6ead2" stroke="#123b2c" stroke-width="8"/>
+ <line x1="278" y1="262" x2="278" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="300" y1="262" x2="300" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="322" y1="262" x2="322" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="344" y1="262" x2="344" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="366" y1="262" x2="366" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="388" y1="262" x2="388" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="410" y1="262" x2="410" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="432" y1="262" x2="432" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="454" y1="262" x2="454" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="476" y1="262" x2="476" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="498" y1="262" x2="498" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="520" y1="262" x2="520" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="542" y1="262" x2="542" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="564" y1="262" x2="564" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="586" y1="262" x2="586" y2="334" stroke="#cfc3a8" stroke-width="6"/><line x1="608" y1="262" x2="608" y2="334" stroke="#cfc3a8" stroke-width="6"/>
+ <rect x="236" y="340" width="428" height="30" rx="8" fill="#d9cdb2" stroke="#123b2c" stroke-width="6"/>
+ <path d="M246 366 L654 366 L640 940 Q640 980 600 980 L300 980 Q260 980 260 940 Z" fill="#e8892b" stroke="#123b2c" stroke-width="8" opacity=".96"/>
+ <path d="M290 400 L300 930" stroke="#ffd29a" stroke-width="18" stroke-linecap="round" opacity=".7"/>
+ <rect x="282" y="470" width="340" height="400" rx="10" fill="#fdf8ee" stroke="#123b2c" stroke-width="5"/>
+ <rect x="282" y="470" width="340" height="62" rx="10" fill="#1d3557"/><rect x="282" y="510" width="340" height="22" fill="#1d3557"/>
+ <text x="452" y="514" font-family="Rubik" font-size="17" fill="#f6ead2" text-anchor="middle" letter-spacing="1">HIGH SCHOOL PHARMACY</text>
+ <text x="300" y="578" font-family="Elite" font-size="22" fill="#222">PATIENT: CLASS OF 2027</text>
+ <text x="300" y="612" font-family="Elite" font-size="22" fill="#222">DX: SENIORITIS (ACUTE)</text>
+ <line x1="300" y1="630" x2="604" y2="630" stroke="#222" stroke-width="2" stroke-dasharray="4 5"/>
+ <text x="300" y="676" font-family="Bowlby" font-size="31" fill="#d8352a">Rx GRADUATION</text>
+ <text x="300" y="714" font-family="Elite" font-size="22" fill="#222">TAKE ONCE, IN MAY.</text>
+ <text x="300" y="746" font-family="Elite" font-size="22" fill="#222">DO NOT OPERATE HOMEWORK.</text>
+ <text x="300" y="778" font-family="Elite" font-size="22" fill="#222">MAY CAUSE NAPPING.</text>
+ <text x="300" y="830" font-family="Elite" font-size="24" fill="#222">REFILLS: 0</text>
+ <rect x="470" y="800" width="134" height="46" rx="6" fill="#f2b33d"/>
+ <text x="537" y="832" font-family="Rubik" font-size="20" fill="#123b2c" text-anchor="middle">NO CURE</text>
+</g>
+<text x="450" y="1062" font-family="Rubik" font-size="22" fill="#f6ead2" text-anchor="middle" letter-spacing="4" opacity=".9">SECOND SEMESTER · SYMPTOMS SEVERE</text></svg></div></body></html>
